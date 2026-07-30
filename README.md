@@ -1,14 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:4F46E5&height=220&section=header&text=Kollipara%20Pranathi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:DC2626&height=220&section=header&text=Kollipara%20Pranathi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:pranathiklp2006@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Pranathi19-K">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=Pranathi2425&label=Profile%20Views&color=4F46E5&style=flat"/>
+<a href="https://github.com/Pranathi19-K"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=Pranathi2425&label=Profile%20Views&color=DC2626&style=flat"/>
 
 </div>
 
@@ -160,15 +157,15 @@ MongoDB • Express • React • Node.js
 
 <p align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranathi2425&theme=tokyonight&show_icons=true&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranathi2425&theme=redical&show_icons=true&hide_border=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranathi2425&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranathi2425&layout=compact&theme=redical&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Pranathi2425&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Pranathi2425&theme=redical&hide_border=true"/>
 
 </p>
 
@@ -182,7 +179,7 @@ MongoDB • Express • React • Node.js
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Pranathi2425">
+<a href="https://github.com/Pranathi19-K">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -198,6 +195,6 @@ MongoDB • Express • React • Node.js
 
 ### ⭐ Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4F46E5,0f0f0f&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=DC2626,0f0f0f&height=120&section=footer"/>
 
 </div>
